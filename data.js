@@ -607,6 +607,6 @@ window.COMPANIES = [
 window.SOURCES = [
   ["Financials", "CompanyWall Business (FINA annual statements), one link per company in the table", "https://www.companywall.hr"],
   ["Financials", "FINA public register of annual financial statements (RGFI)", "https://rgfi.fina.hr/JavnaObjava-web/"],
-  ["Benchmark", "Financial benchmark: Atlantic, Podravka, Kraš (margin benchmark)", "https://financial-benchmark.vercel.app"],
+  ["Benchmark", "Financial benchmark: Atlantic, Podravka, Kraš (margin benchmark)", "https://financial-benchmark-chi.vercel.app"],
   ["Buyer", "Atlantic Grupa 2025 results", "https://eho.zse.hr/fileadmin/issuers/ATGR/FI-ATGR-0e83c508fcccc0405155885b16910957.pdf"],
 ];
